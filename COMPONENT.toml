@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-betteroffice-docs"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "betteroffice docs component"
 upstream = []
