@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-betteroffice-docs — document CLI.
 //!
 //! Commands:

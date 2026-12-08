@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 /// BetterOffice Docs: document model with paragraphs, inline styles, export.
 #[derive(Debug, Clone, PartialEq)]
 pub enum Align {
