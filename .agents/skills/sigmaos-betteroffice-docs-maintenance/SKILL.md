@@ -1,6 +1,6 @@
 ---
 name: sigmaos-betteroffice-docs-maintenance
-description: Maintain SigmaOS-betteroffice-docs (system): betteroffice docs component
+description: "Maintain SigmaOS-betteroffice-docs (system): betteroffice docs component"
 ---
 
 # SigmaOS-betteroffice-docs Maintenance & Parity Skill
