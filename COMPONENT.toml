@@ -7,7 +7,7 @@ description = "BetterOffice Docs: document model with paragraphs, inline styles,
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["betteroffice-docs", "sigmaos-betteroffice-docs"]
 depends_on = []
 
 [maturity]
