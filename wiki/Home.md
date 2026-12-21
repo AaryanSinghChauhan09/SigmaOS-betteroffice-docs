@@ -4,7 +4,7 @@ betteroffice docs component
 
 ## Overview
 
-`SigmaOS-betteroffice-docs` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-betteroffice-docs` — BetterOffice Docs: document model with paragraphs, inline styles, export. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
