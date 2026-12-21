@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** betteroffice docs component
+- **Description:** BetterOffice Docs: document model with paragraphs, inline styles, export
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-betteroffice-docs` · Version `0.1.0` · Kind `-betteroffice-docs` · Category `sigmaos`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

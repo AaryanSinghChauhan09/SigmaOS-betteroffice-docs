@@ -3,7 +3,7 @@ name = "SigmaOS-betteroffice-docs"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "betteroffice docs component"
+description = "BetterOffice Docs: document model with paragraphs, inline styles, export"
 upstream = []
 
 [contract]
