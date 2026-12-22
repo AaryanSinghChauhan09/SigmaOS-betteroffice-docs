@@ -1,6 +1,6 @@
 # SigmaOS-betteroffice-docs
 
-- **Description:** betteroffice docs component
+- **Description:** BetterOffice Docs: document model with paragraphs, inline styles, export
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~381 non-empty LOC
 - **Tests:** `tests/` present
