@@ -2,5 +2,5 @@
 name = "betteroffice-docs"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS BetterOffice Docs — web-based document editor"
+description = "BetterOffice Docs: document model with paragraphs, inline styles, export"
 license = "GPL-3.0-or-later"
