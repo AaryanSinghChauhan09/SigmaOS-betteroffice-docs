@@ -6,7 +6,7 @@ betteroffice docs component
 
 SigmaOS-betteroffice-docs is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `betteroffice-docs`, `sigmaos-betteroffice-docs`
 
 **Depends on:** (none)
 
